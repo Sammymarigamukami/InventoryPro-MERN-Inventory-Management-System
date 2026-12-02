@@ -166,7 +166,7 @@ const ProductDetailsDrawer = ({
                                 Profit
                             </Text>
                             <Text className="text-xl font-bold text-green-600">
-                                ₹{profitMargin}
+                                Ksh{profitMargin}
                             </Text>
                         </div>
                     </div>
@@ -203,7 +203,7 @@ const ProductDetailsDrawer = ({
                                     Buying Price
                                 </Text>
                                 <Text className="text-base font-semibold text-gray-900">
-                                    ₹
+                                    Ksh
                                     {product.buying_price?.toFixed(2) || "0.00"}
                                 </Text>
                             </div>
@@ -213,7 +213,7 @@ const ProductDetailsDrawer = ({
                                     Selling Price
                                 </Text>
                                 <Text className="text-base font-semibold text-blue-600">
-                                    ₹
+                                    Ksh
                                     {product.selling_price?.toFixed(2) ||
                                         "0.00"}
                                 </Text>

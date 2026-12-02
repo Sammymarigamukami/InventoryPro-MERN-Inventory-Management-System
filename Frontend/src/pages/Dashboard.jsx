@@ -291,7 +291,7 @@ const Dashboard = () => {
                                         <ShoppingCartOutlined className="text-2xl text-success" />
                                     }
                                     formatter={(value) =>
-                                        `₹${value.toLocaleString()}`
+                                        `Ksh${value.toLocaleString()}`
                                     }
                                 />
                             </Col>
@@ -305,7 +305,7 @@ const Dashboard = () => {
                                         <ShoppingOutlined className="text-2xl text-primary" />
                                     }
                                     formatter={(value) =>
-                                        `₹${value.toLocaleString()}`
+                                        `Ksh${value.toLocaleString()}`
                                     }
                                 />
                             </Col>
@@ -319,7 +319,7 @@ const Dashboard = () => {
                                         <DollarOutlined className="text-2xl text-purple" />
                                     }
                                     formatter={(value) =>
-                                        `₹${value.toLocaleString()}`
+                                        `Ksh${value.toLocaleString()}`
                                     }
                                     precision={2}
                                 />

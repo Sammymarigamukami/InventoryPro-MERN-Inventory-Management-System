@@ -121,7 +121,7 @@ const OrderFormItems = ({ products, onRemove, name, restField }) => {
                                 step={0.01}
                                 className="w-full"
                                 size="large"
-                                prefix="₹"
+                                prefix="Ksh"
                             />
                         </Form.Item>
                     </Col>

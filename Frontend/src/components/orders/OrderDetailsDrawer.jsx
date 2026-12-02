@@ -56,7 +56,7 @@ const OrderDetailsDrawer = ({
             width: 120,
             render: (price) => (
                 <span className="text-gray-700 font-medium">
-                    ₹{price?.toFixed(2) || "0.00"}
+                    Ksh{price?.toFixed(2) || "0.00"}
                 </span>
             ),
         },
@@ -68,7 +68,7 @@ const OrderDetailsDrawer = ({
             width: 120,
             render: (total) => (
                 <span className="text-green-600 font-semibold text-lg">
-                    ₹{total?.toFixed(2) || "0.00"}
+                    Ksh{total?.toFixed(2) || "0.00"}
                 </span>
             ),
         },
@@ -157,7 +157,7 @@ const OrderDetailsDrawer = ({
                                 Subtotal
                             </span>
                             <span className="text-sm font-medium text-gray-900">
-                                ₹{selectedOrder.sub_total?.toFixed(2)}
+                                Ksh{selectedOrder.sub_total?.toFixed(2)}
                             </span>
                         </div>
                         <div className="flex items-center justify-between">
@@ -165,7 +165,7 @@ const OrderDetailsDrawer = ({
                                 GST (18%)
                             </span>
                             <span className="text-sm font-medium text-gray-900">
-                                ₹
+                                Ksh
                                 {(
                                     selectedOrder.total -
                                     selectedOrder.sub_total
@@ -178,7 +178,7 @@ const OrderDetailsDrawer = ({
                                 Total Amount
                             </span>
                             <span className="text-xl font-bold text-green-600">
-                                ₹{selectedOrder.total?.toFixed(2)}
+                                <Ksh></Ksh>{selectedOrder.total?.toFixed(2)}
                             </span>
                         </div>
                     </div>

@@ -91,7 +91,7 @@ const OrdersTable = ({
             align: "right",
             render: (amount) => (
                 <span className="font-semibold text-green-600 text-base">
-                    ₹{amount.toFixed(2)}
+                    Ksh{amount.toFixed(2)}
                 </span>
             ),
         },
@@ -214,7 +214,7 @@ const OrdersTable = ({
                                 Total
                             </span>
                             <span className="text-base font-bold text-green-600">
-                                ₹{order.total.toFixed(2)}
+                                Ksh{order.total.toFixed(2)}
                             </span>
                         </div>
                     </div>

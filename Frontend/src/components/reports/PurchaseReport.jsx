@@ -135,7 +135,7 @@ const PurchaseReport = () => {
             csvData.push([
                 item.supplier_name,
                 item.shopname || "N/A",
-                `₹${item.total_purchases.toFixed(2)}`,
+                `Ksh${item.total_purchases.toFixed(2)}`,
                 item.count,
             ]);
         });
@@ -192,7 +192,7 @@ const PurchaseReport = () => {
             sorter: (a, b) => a.total_purchases - b.total_purchases,
             render: (total) => (
                 <span className="font-medium text-green-600">
-                    ₹{total.toFixed(2)}
+                    Ksh{total.toFixed(2)}
                 </span>
             ),
             width: 130,
@@ -285,7 +285,7 @@ const PurchaseReport = () => {
                                 valueStyle={{ color: "#52c41a" }}
                                 className="dashboard-stat-card"
                                 formatter={(value) =>
-                                    `₹${value.toLocaleString()}`
+                                    `Ksh${value.toLocaleString()}`
                                 }
                                 precision={2}
                             />
@@ -428,13 +428,13 @@ const PurchaseReport = () => {
                                                         : 12,
                                             }}
                                             tickFormatter={(value) =>
-                                                `₹${value}`
+                                                `Ksh${value}`
                                             }
                                         />
                                         <Tooltip
                                             formatter={(value, name) => [
                                                 name === "total_purchases"
-                                                    ? `₹${value.toFixed(2)}`
+                                                    ? `Ksh${value.toFixed(2)}`
                                                     : value,
                                                 name === "total_purchases"
                                                     ? "Total Purchases"

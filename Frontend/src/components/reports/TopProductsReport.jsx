@@ -267,7 +267,7 @@ const TopProductsReport = () => {
                                     : "text-base"
                             }`}
                         >
-                            ₹
+                            Ksh
                             {window.innerWidth < 768
                                 ? avgPrice.toFixed(0)
                                 : avgPrice.toFixed(2)}
@@ -534,12 +534,12 @@ const TopProductsReport = () => {
                                                         : 12,
                                             }}
                                             tickFormatter={(value) =>
-                                                `₹${value}`
+                                                `Ksh${value}`
                                             }
                                         />
                                         <Tooltip
                                             formatter={(value, name) => [
-                                                `₹${value.toFixed(2)}`,
+                                                `Ksh${value.toFixed(2)}`,
                                                 "Revenue",
                                             ]}
                                             labelFormatter={(label) =>
@@ -625,7 +625,7 @@ const TopProductsReport = () => {
                                 </Pie>
                                 <Tooltip
                                     formatter={(value, name) => [
-                                        `₹${value.toFixed(2)}`,
+                                        `Ksh${value.toFixed(2)}`,
                                         "Revenue",
                                     ]}
                                 />

@@ -232,7 +232,7 @@ const StockReport = () => {
             width: window.innerWidth < 768 ? 80 : 120,
             render: (price) => (
                 <span className="font-medium text-blue-600 text-xs sm:text-sm">
-                    ₹{price.toFixed(0)}
+                    Ksh{price.toFixed(0)}
                 </span>
             ),
             responsive: ["sm"],
@@ -245,7 +245,7 @@ const StockReport = () => {
             width: window.innerWidth < 768 ? 80 : 120,
             render: (price) => (
                 <span className="font-medium text-green-600 text-xs sm:text-sm">
-                    ₹{price.toFixed(0)}
+                    Ksh{price.toFixed(0)}
                 </span>
             ),
             responsive: ["md"],
@@ -258,7 +258,7 @@ const StockReport = () => {
             width: window.innerWidth < 768 ? 100 : 140,
             render: (value) => (
                 <span className="font-medium text-purple-600 text-xs sm:text-sm">
-                    ₹{value.toFixed(0)}
+                    Ksh{value.toFixed(0)}
                 </span>
             ),
             responsive: ["lg"],
@@ -421,7 +421,7 @@ const StockReport = () => {
                         }
                         valueStyle={{ color: "#722ed1" }}
                         className="dashboard-stat-card"
-                        formatter={(value) => `₹${value.toLocaleString()}`}
+                        formatter={(value) => `Ksh${value.toLocaleString()}`}
                         precision={2}
                     />
                 </Col>

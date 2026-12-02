@@ -78,7 +78,7 @@ const OrderFilters = ({
                     />
 
                     <InputNumber
-                        placeholder="Min Total (₹)"
+                        placeholder="Min Total (Ksh)"
                         value={totalRange.min}
                         onChange={(value) =>
                             onFilterChange("total_range", {
@@ -88,7 +88,7 @@ const OrderFilters = ({
                         }
                         className="w-full h-10"
                         min={0}
-                        prefix="₹"
+                        prefix="Ksh"
                         formatter={(value) =>
                             value
                                 ? `${value}`.replace(
@@ -97,11 +97,11 @@ const OrderFilters = ({
                                   )
                                 : ""
                         }
-                        parser={(value) => value.replace(/₹\s?|(,*)/g, "")}
+                        parser={(value) => value.replace(/Ksh\s?|(,*)/g, "")}
                     />
 
                     <InputNumber
-                        placeholder="Max Total (₹)"
+                        placeholder="Max Total (Ksh)"
                         value={totalRange.max}
                         onChange={(value) =>
                             onFilterChange("total_range", {
@@ -111,7 +111,7 @@ const OrderFilters = ({
                         }
                         className="w-full h-10"
                         min={0}
-                        prefix="₹"
+                        prefix="Ksh"
                         formatter={(value) =>
                             value
                                 ? `${value}`.replace(
@@ -120,7 +120,7 @@ const OrderFilters = ({
                                   )
                                 : ""
                         }
-                        parser={(value) => value.replace(/₹\s?|(,*)/g, "")}
+                        parser={(value) => value.replace(/Ksh\s?|(,*)/g, "")}
                     />
                 </div>
 

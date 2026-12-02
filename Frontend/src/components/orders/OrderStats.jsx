@@ -41,7 +41,7 @@ const OrderStats = ({ stats }) => {
                         value={stats.revenue}
                         icon={<DollarOutlined className="text-2xl" />}
                         valueStyle={{ color: "#389e0d" }}
-                        formatter={(value) => `₹${value.toLocaleString()}`}
+                        formatter={(value) => `Ksh${value.toLocaleString()}`}
                         precision={2}
                     />
                 </Col>

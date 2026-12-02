@@ -108,7 +108,7 @@ const SalesReport = () => {
         csvData.push(["Sales Report Summary"]);
         csvData.push([
             "Total Sales",
-            `₹${salesData.summary.totalSales.toFixed(2)}`,
+            `Ksh${salesData.summary.totalSales.toFixed(2)}`,
         ]);
         csvData.push(["Total Orders", salesData.summary.totalOrders]);
         csvData.push([""]);
@@ -128,7 +128,7 @@ const SalesReport = () => {
             csvData.push([
                 item.product_name,
                 item.quantity,
-                `₹${item.total.toFixed(2)}`,
+                `Ksh${item.total.toFixed(2)}`,
             ]);
         });
 
@@ -184,7 +184,7 @@ const SalesReport = () => {
             sorter: (a, b) => a.total - b.total,
             render: (total) => (
                 <span className="font-medium text-green-600">
-                    ₹{total.toFixed(2)}
+                    Ksh{total.toFixed(2)}
                 </span>
             ),
             width: 120,
@@ -197,7 +197,7 @@ const SalesReport = () => {
                     record.quantity > 0 ? record.total / record.quantity : 0;
                 return (
                     <span className="font-medium text-purple-600">
-                        ₹{avgPrice.toFixed(2)}
+                        Ksh{avgPrice.toFixed(2)}
                     </span>
                 );
             },
@@ -259,7 +259,7 @@ const SalesReport = () => {
                                 valueStyle={{ color: "#52c41a" }}
                                 className="dashboard-stat-card"
                                 formatter={(value) =>
-                                    `₹${value.toLocaleString()}`
+                                    `Ksh${value.toLocaleString()}`
                                 }
                                 precision={2}
                             />
@@ -320,7 +320,7 @@ const SalesReport = () => {
                                         <Tooltip
                                             formatter={(value, name) => [
                                                 name === "total"
-                                                    ? `₹${value.toFixed(2)}`
+                                                    ? `Ksh${value.toFixed(2)}`
                                                     : value,
                                                 name === "total"
                                                     ? "Sales"
@@ -430,7 +430,7 @@ const SalesReport = () => {
                                                         name
                                                     ) => [
                                                         name === "total"
-                                                            ? `₹${value.toFixed(2)}`
+                                                            ? `Ksh${value.toFixed(2)}`
                                                             : value,
                                                         name === "total"
                                                             ? "Sales"
@@ -525,7 +525,7 @@ const SalesReport = () => {
                                                 </Pie>
                                                 <Tooltip
                                                     formatter={(value) => [
-                                                        `₹${value.toFixed(2)}`,
+                                                        `Ksh${value.toFixed(2)}`,
                                                         "Sales",
                                                     ]}
                                                 />
